@@ -1,0 +1,17 @@
+-keep class com.facebook.react.** { *; }
+-keep class com.facebook.hermes.** { *; }
+-keep class com.facebook.jni.**   { *; }
+-keep class org.sqlite.**           { *; }
+-keep class org.sqlite.database.**  { *; }
+-keep class com.mrousavy.camera.**  { *; }
+-keep class com.emeraldsanto.encryptedstorage.** { *; }
+-keep class com.rnfs.**             { *; }
+-keep class com.oblador.vectoricons.** { *; }
+-keep class com.reactnativecommunity.asyncstorage.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-keep class okhttp3.** { *; }
+-keep class okio.**    { *; }
+-keepattributes *Annotation*
+-keepattributes SourceFile,LineNumberTable
+-keep public class * extends java.lang.Exception
